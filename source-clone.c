@@ -133,7 +133,7 @@ void source_clone_switch_source(struct source_clone *context, obs_source_t *sour
 		if (obs_source_showing(context->source))
 			obs_source_dec_showing(prev_source);
 		if (context->active_clone && obs_source_active(context->source))
-			obs_source_dec_active(source);
+			obs_source_dec_active(prev_source);
 		obs_source_release(prev_source);
 	}
 	obs_weak_source_release(context->clone);
